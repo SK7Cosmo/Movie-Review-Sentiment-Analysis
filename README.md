@@ -3,11 +3,8 @@
 ### 📌 Data Processing
 - Load movie review dataset
 - Clean text
-- Text normalization  
----
-
-### 🔢 Feature Engineering
-- Vectorization using GloVe embedding
+- Tokenization
+- Vectorization (GloVe embedding)
 ---
 
 ### 🧠 Models Used
